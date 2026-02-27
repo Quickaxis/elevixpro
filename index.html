@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elevix Pro - Premium Digital Subscriptions</title>
+    <meta name="description"
+        content="Unlock Premium Digital Access at Smart Prices. OTT, AI Tools, Creative Software, and more.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Grain Texture Overlay -->
+    <div class="noise-overlay"></div>
+
+    <!-- Background Elements -->
+    <div class="parallax-container">
+        <!-- Layer 2: Large Blurred Glow -->
+        <div class="parallax-layer" data-speed="6">
+            <div class="bg-glow blob-1"></div>
+        </div>
+        <div class="parallax-layer" data-speed="-8">
+            <div class="bg-glow blob-2"></div>
+        </div>
+
+        <!-- Layer 3: Soft Floating Orbs -->
+        <div class="parallax-layer" data-speed="12">
+            <div class="floating-orb orb-1"></div>
+        </div>
+        <div class="parallax-layer" data-speed="-10">
+            <div class="floating-orb orb-2"></div>
+        </div>
+        <div class="parallax-layer" data-speed="8">
+            <div class="floating-orb orb-3"></div>
+        </div>
+    </div>
+
+    <!-- Sticky Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">Elevix<span class="accent">Pro</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" id="cart-toggle">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-badge" id="cart-badge">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content reveal">
+            <div class="hero-light-glow"></div>
+            <div class="tagline">Unlock Premium Digital Access</div>
+            <h1 class="hero-headline">Access Premium Subscriptions.<br><span class="accent fade-text">Pay Less.
+                    Experience More.</span></h1>
+            <p class="hero-subtext">OTT • AI Tools • Creative Software • VPN • Learning Platforms</p>
+            <div class="hero-buttons">
+                <a href="#categories" class="btn btn-primary">Explore Plans</a>
+                <a href="https://wa.me/917888349731" target="_blank" class="btn btn-secondary"><i
+                        class="fa-brands fa-whatsapp"></i> Contact Support</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories & Products Container -->
+    <div class="categories-wrapper" id="categories">
+
+        <!-- STREAMING -->
+        <section class="category-section">
+            <h2 class="category-title reveal">Streaming <span class="accent">Entertainment</span></h2>
+            <div class="product-grid" id="grid-streaming">
+                <!-- Products dynamically generated or hardcoded below -->
+            </div>
+        </section>
+
+        <!-- MUSIC -->
+        <section class="category-section">
+            <h2 class="category-title reveal">Premium <span class="accent">Music</span></h2>
+            <div class="product-grid" id="grid-music">
+                <!-- Products -->
+            </div>
+        </section>
+
+        <!-- AI & SOFTWARE -->
+        <section class="category-section">
+            <h2 class="category-title reveal">AI & <span class="accent">Software</span></h2>
+            <div class="product-grid" id="grid-ai">
+                <!-- Products -->
+            </div>
+        </section>
+
+        <!-- CREATIVE TOOLS -->
+        <section class="category-section">
+            <h2 class="category-title reveal">Creative <span class="accent">Tools</span></h2>
+            <div class="product-grid" id="grid-creative">
+                <!-- Products -->
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content glass-panel reveal">
+            <div class="footer-brand">
+                <h3>Elevix<span class="accent">Pro</span></h3>
+                <p>Unlock Premium Digital Access at Smart Prices</p>
+            </div>
+            <div class="footer-contact">
+                <p><i class="fa-solid fa-phone"></i> +91 788 834 9731</p>
+                <p><i class="fa-solid fa-envelope"></i> ottplatform2604s@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Elevix Pro. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Drawer (Overlay) -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer glass-panel" id="cart-drawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart" id="close-cart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items injected here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-amount">₹0</span>
+            </div>
+            <button class="btn btn-primary btn-block" id="proceed-checkout">
+                <i class="fa-brands fa-whatsapp"></i> Proceed to Buy on WhatsApp
+            </button>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/917888349731" class="floating-wa" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
